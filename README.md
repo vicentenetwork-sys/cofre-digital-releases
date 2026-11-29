@@ -43,7 +43,7 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
 | Recurso | O que faz |
 |---|---|
 | 💳 **Contas e cartões** | Conta corrente, poupança, dinheiro e investimentos; cartões de crédito com faturas, fechamento, parcelas futuras, antecipação, limite e cartões físicos. |
-| 🧾 **Lançamentos** | Receitas, despesas e transferências; parcelados e recorrentes; comprovantes anexados (cifrados); busca avançada e filtros salvos. |
+| 🧾 **Lançamentos** | Receitas, despesas e transferências; parcelados e recorrentes; comprovantes anexados (cifrados); busca avançada e filtros salvos; ajuste de saldo com o valor que o banco mostra. Nos campos de valor, digite só os números (123456 vira 1.234,56). |
 | 🏦 **Importação** | Extratos OFX, CSV, QIF e planilhas (XLSX, XLS, ODS), com conciliação automática e regras de preenchimento. Desfaz a importação inteira se precisar. |
 | 🔄 **Migrar do Meu Dinheiro** | Traz anos de histórico do Meu Dinheiro Web (contas, cartões, faturas, categorias, contatos e lançamentos) e confere o saldo de cada conta. |
 | 📊 **Painel e relatórios** | Visão geral personalizável e 20 relatórios: fluxo de caixa, categorias, contas a pagar e a receber, DRE, balanço, evolução do patrimônio, previsão de saldo e mais. Imprime e exporta. |
@@ -53,7 +53,8 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
 | 👨‍👩‍👧 **Para a família** | Vários usuários, com acesso só a algumas contas, centros ou projetos; verificação em duas etapas e log de auditoria. |
 | 💾 **Backup** | Automático todo dia e cifrado; cópia externa em pendrive, HD, pasta de nuvem ou S3/R2; restauração pela própria tela. |
 | 🌎 **Multimoeda** | Contas em outras moedas, com cotações cadastradas. |
-| 📱 **App Android** | Conecta ao seu Cofre com um QR code, abre com a digital, salva exportações em Downloads e imprime relatórios. Atalho de lançamento rápido no ícone. Os dados continuam só no seu Cofre. |
+| 📱 **App Android** | Conecta ao seu Cofre com um QR code, abre com a digital, salva exportações em Downloads e imprime relatórios. Atalho de lançamento rápido no ícone, avisos de contas a vencer e fatura fechando, e widget com o saldo na tela inicial. Os dados continuam só no seu Cofre. |
+| 🪟 **No Windows** | Ícone ao lado do relógio, iniciar com o Windows e, se quiser, rodar como serviço: o Cofre fica no ar com o PC ligado, mesmo sem ninguém conectado. |
 | 🎨 **Aparência** | Modo escuro, claro ou automático e sete perfis de cores (Cofre, Homem de Ferro, Capitão América, Thor, Hulk, Viúva Negra e Gavião Arqueiro). Receitas, despesas e transferências mantêm as cores de sempre. |
 
 ## Fotos
@@ -129,7 +130,29 @@ O mesmo Cofre roda com Docker numa VPS, atrás do Cloudflare Tunnel, sem nenhuma
 - **Criptografia:** o banco de dados, os anexos e os backups são cifrados; só abrem com a sua senha ou com a chave de recuperação.
 - **Atualização segura:** o Cofre avisa quando há versão nova (Configurações › Sobre), baixa, confere a assinatura digital (minisign/Ed25519) e reinicia. Se a versão nova não subir, ele volta sozinho para a anterior. Sem internet, tudo continua funcionando.
 - **Conferência manual:** cada versão traz `SHA256SUMS.txt` com o SHA-256 de todos os arquivos, e o `latest.json.minisig`. Veja [todas as versões](../../releases).
+- **Versões:** a 5.0.0 é a versão inicial estável. O primeiro número muda só em grandes mudanças, o segundo quando entram funções novas ou correções de segurança, e o terceiro nos ajustes menores.
+
+## Licença
+
+Desenvolvido por **Reginaldo A. Vicente** · Contato: vicente.network@gmail.com
+
+© 2026 Reginaldo A. Vicente. Todos os direitos reservados.
+
+Este aplicativo é **gratuito para uso pessoal e comercial**. O usuário pode instalar e usar o software sem custo.
+
+Não é permitido:
+
+- modificar, adaptar ou criar obras derivadas;
+- descompilar, desmontar ou fazer engenharia reversa;
+- copiar, distribuir ou publicar o código-fonte;
+- redistribuir o aplicativo com alterações, ou vendê-lo.
+
+Este software é fornecido "no estado em que se encontra", sem garantias de qualquer tipo. O autor não se responsabiliza por danos decorrentes do seu uso.
+
+Software protegido pela Lei nº 9.609/1998 (Lei do Software) e pela Lei nº 9.610/1998 (Direitos Autorais).
+
+<sub>© 2026 Reginaldo A. Vicente. All rights reserved. This software is free to use. Modification, reverse engineering, redistribution of altered versions, and use of the source code are prohibited without the author's written permission.</sub>
 
 ---
 
-<sub>Este repositório tem só as versões publicadas; o código-fonte não é público. © vicentenetwork-sys. Todos os direitos reservados.</sub>
+<sub>Este repositório tem só as versões publicadas; o código-fonte não é público.</sub>
