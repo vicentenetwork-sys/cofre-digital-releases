@@ -42,8 +42,8 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
 
 | Recurso | O que faz |
 |---|---|
-| 💳 **Contas e cartões** | Conta corrente, poupança, dinheiro e investimentos; cartões de crédito com faturas, fechamento, parcelas futuras, antecipação, limite e cartões físicos. |
-| 🧾 **Lançamentos** | Receitas, despesas e transferências; parcelados e recorrentes; comprovantes anexados (cifrados); busca avançada e filtros salvos; ajuste de saldo com o valor que o banco mostra. Nos campos de valor, digite só os números (123456 vira 1.234,56). |
+| 💳 **Contas e cartões** | Conta corrente, poupança, dinheiro e investimentos, com o logo oficial de mais de 900 instituições financeiras; cartões de crédito com faturas, fechamento, parcelas futuras, antecipação, limite e cartões físicos. |
+| 🧾 **Lançamentos** | Receitas, despesas e transferências; parcelados e recorrentes; comprovantes anexados (cifrados); busca avançada (inclusive por status) e filtros salvos; ajuste de saldo com o valor que o banco mostra. Nos campos de valor, digite só os números (123456 vira 1.234,56). |
 | 🏦 **Importação** | Extratos OFX, CSV, QIF e planilhas (XLSX, XLS, ODS), com conciliação automática e regras de preenchimento. Desfaz a importação inteira se precisar. |
 | 🔄 **Migrar do Meu Dinheiro** | Traz anos de histórico do Meu Dinheiro Web (contas, cartões, faturas, categorias, contatos e lançamentos) e confere o saldo de cada conta. |
 | 📊 **Painel e relatórios** | Visão geral personalizável e 20 relatórios: fluxo de caixa, categorias, contas a pagar e a receber, DRE, balanço, evolução do patrimônio, previsão de saldo e mais. Imprime e exporta. |
