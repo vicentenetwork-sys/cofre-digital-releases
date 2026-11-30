@@ -32,7 +32,7 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
     </td>
     <td width="33%" valign="top">
       <h3>📱 Em qualquer lugar</h3>
-      Use no PC e no navegador do celular, pela rede de casa. Ou coloque numa VPS atrás da Cloudflare e acesse de onde estiver, com a família.
+      Use no PC e no navegador do celular, em casa ou de fora (DDNS do roteador, com verificação em duas etapas). Ou coloque numa VPS atrás da Cloudflare e acesse de onde estiver, com a família.
     </td>
   </tr>
 </table>
@@ -101,7 +101,7 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
 
 1. Abra a [versão mais nova](../../releases/latest) e baixe `CofreDigital-<versão>-windows-x64-portable.zip`.
 2. Extraia numa pasta sua (Documentos, outra unidade ou pendrive). Evite pastas sincronizadas (OneDrive, Google Drive, Dropbox): sincronizar o banco aberto pode corrompê-lo.
-3. Abra `CofreDigital.exe`. O Cofre abre no navegador e fica com um ícone ao lado do relógio.
+3. Abra `CofreDigital.exe`. O Cofre abre no navegador em `https://localhost:8743` e fica com um ícone ao lado do relógio. Na primeira vez, o Windows pergunta se confia no certificado do Cofre: clique em **Sim**.
 4. No primeiro acesso, entre com `admin` / `admin`. O app pede uma senha nova e mostra a **chave de recuperação**: guarde-a fora do computador. Sem a senha e sem a chave, ninguém consegue recuperar os dados.
 
 > O executável ainda não tem assinatura de código. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações › Executar assim mesmo**.
@@ -115,6 +115,8 @@ Use o Cofre pelo navegador do celular (Android ou iPhone):
 3. Para ter um ícone na tela inicial, use **Instalar app** ou **Adicionar à Tela de Início**.
 
 > Em Androids mais novos, se a página não abrir, permita **Dispositivos por perto** para o navegador nas configurações do celular.
+
+**Fora de casa:** em **Configurações › Rede › Acesso de fora de casa**, informe o endereço do DDNS do seu roteador e encaminhe a porta 8743. De fora, a verificação em duas etapas é obrigatória e as ações de administração só podem ser feitas em casa.
 
 ### 🐳 Num servidor (VPS Linux)
 
