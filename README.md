@@ -41,14 +41,14 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
 
 | Recurso | O que faz |
 |---|---|
-| 💳 **Contas e cartões** | Conta corrente, poupança, dinheiro e investimentos, com o logo oficial de mais de 900 instituições financeiras; cartões de crédito com o logo da bandeira, faturas, fechamento, parcelas futuras, antecipação, limite, cartões físicos e conferência da fatura com o PDF do banco. |
+| 💳 **Contas e cartões** | Conta corrente, poupança, dinheiro e investimentos, com o logo oficial de mais de 900 instituições financeiras; cartões de crédito com o logo da bandeira, faturas, fechamento, parcelas futuras, antecipação, limite, cartões físicos e conferência da fatura com o PDF, OFX ou CSV do banco (o PDF com senha abre pelo CPF do titular, se cadastrado). |
 | 🧾 **Lançamentos** | Receitas, despesas e transferências; parcelados e recorrentes; comprovantes anexados (cifrados); busca avançada (inclusive por status) e filtros salvos; ajuste de saldo com o valor que o banco mostra. Nos campos de valor, digite só os números (123456 vira 1.234,56). |
 | 🏦 **Importação** | Extratos OFX, CSV, QIF e planilhas (XLSX, XLS, ODS), com conciliação automática e regras de preenchimento. Desfaz a importação inteira se precisar. |
 | 🔄 **Migrar do Meu Dinheiro** | Traz anos de histórico do Meu Dinheiro Web (contas, cartões, faturas, categorias, contatos e lançamentos) e confere o saldo de cada conta. |
 | 📊 **Painel e relatórios** | Visão geral personalizável e 20 relatórios: fluxo de caixa, categorias, contas a pagar e a receber, DRE, balanço, evolução do patrimônio, previsão de saldo e mais. Imprime e exporta. |
 | 🎯 **Orçamento e metas** | Orçamento por categoria e por centro de custo, metas de economia e fechamento de posição depois de conferir com o banco. |
 | 📈 **Investimentos** | Ativos, compras e vendas, proventos, desdobramentos, carteira com preço médio e rentabilidade, e o IR mensal de renda variável. |
-| 🧮 **Calculadoras** | Salário líquido (INSS, IR, quanto cai no dia 15 e no dia 30, e lança como receita prevista) e abatimento de IR (simplificada × completa e quanto ainda dá para abater com PGBL). |
+| 🧮 **Calculadoras** | Salário líquido, 13º e férias (INSS, IR, quanto cai em cada data, e lança como receita prevista) e abatimento de IR (simplificada × completa, soma das deduções já lançadas, comprovantes em ZIP e quanto ainda dá para abater com PGBL, com lembrete no fim do ano). |
 | 📚 **Contabilidade e impostos** | Plano de contas, balancete, DRE e balanço contábeis; Carnê-Leão. |
 | 👨‍👩‍👧 **Para a família** | Vários usuários, com acesso só a algumas contas, centros ou projetos; verificação em duas etapas e log de auditoria. |
 | 💾 **Backup** | Automático todo dia e cifrado; cópia externa em pendrive, HD, pasta de nuvem ou S3/R2; restauração pela própria tela. |
