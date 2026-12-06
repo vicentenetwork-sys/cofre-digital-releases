@@ -47,6 +47,7 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
 | 🔄 **Migrar do Meu Dinheiro** | Traz anos de histórico do Meu Dinheiro Web (contas, cartões, faturas, categorias, contatos e lançamentos) e confere o saldo de cada conta. |
 | 📊 **Painel e relatórios** | Visão geral personalizável e 20 relatórios: fluxo de caixa, categorias, contas a pagar e a receber, DRE, balanço, evolução do patrimônio, previsão de saldo e mais. Imprime e exporta. |
 | 🎯 **Orçamento e metas** | Orçamento por categoria e por centro de custo, metas de economia e fechamento de posição depois de conferir com o banco. |
+| 🏆 **Vitórias do mês** | No fim e no começo de cada mês, comemora os parcelamentos que terminaram (e quanto ficou livre por mês, com atalho para virar aporte), os aportes em investimentos, as metas atingidas ou que passaram de 25, 50 e 75% e o mês fechado no positivo. |
 | 📈 **Investimentos** | Ativos, compras e vendas, proventos, desdobramentos, carteira com preço médio e rentabilidade, e o IR mensal de renda variável. |
 | 🧮 **Calculadoras** | Salário líquido, 13º e férias (INSS, IR, quanto cai em cada data, e lança como receita prevista) e abatimento de IR (simplificada × completa, soma das deduções já lançadas, comprovantes em ZIP e quanto ainda dá para abater com PGBL, com lembrete no fim do ano). |
 | 📚 **Contabilidade e impostos** | Plano de contas, balancete, DRE e balanço contábeis; Carnê-Leão. |
