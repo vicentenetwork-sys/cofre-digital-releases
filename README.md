@@ -5,7 +5,7 @@
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/vicentenetwork-sys/cofre-digital-releases?label=vers%C3%A3o&color=00b38a&labelColor=1b252b" alt="Versão"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1b252b?labelColor=0d1215" alt="Windows 10 e 11">
-  <img src="https://img.shields.io/badge/Linux-Docker%20%7C%20x64%20%7C%20arm64-1b252b?labelColor=0d1215" alt="Linux: Docker, x64 e arm64">
+  <img src="https://img.shields.io/badge/nuvem-Cloudflare%20(opcional)-1b252b?labelColor=0d1215" alt="Cofre na nuvem, na Cloudflare (opcional)">
   <img src="https://img.shields.io/badge/dados-criptografados-00b38a?labelColor=0d1215" alt="Dados criptografados">
   <img src="https://img.shields.io/badge/idioma-portugu%C3%AAs-1b252b?labelColor=0d1215" alt="Idioma: português">
 </p>
@@ -18,13 +18,13 @@
   <a href="#segurança-e-atualizações">Segurança</a>
 </p>
 
-O **Cofre Digital** é um controle financeiro pessoal e familiar completo que roda **no seu computador**: contas, cartões e faturas, orçamento, relatórios, investimentos e até contabilidade. Abre no navegador do PC e no celular, funciona sem internet e guarda tudo criptografado na sua máquina, ou no seu próprio servidor.
+O **Cofre Digital** é um controle financeiro pessoal e familiar completo que roda **no seu computador**: contas, cartões e faturas, orçamento, relatórios, investimentos e até contabilidade. Abre no navegador do PC e no celular, funciona sem internet e guarda tudo criptografado na sua máquina. Se preferir, também roda na nuvem, na sua própria conta da Cloudflare.
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h3>🔒 Privado</h3>
-      Seus dados ficam com você, criptografados, no PC ou no seu servidor. Sem cadastro em site, sem anúncios e sem mensalidade de nuvem. Funciona offline.
+      Seus dados ficam com você, criptografados, no seu PC ou na sua conta da Cloudflare. Sem cadastro em site, sem anúncios e sem mensalidade. No PC, funciona offline.
     </td>
     <td width="33%" valign="top">
       <h3>🧭 Completo</h3>
@@ -32,7 +32,7 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
     </td>
     <td width="33%" valign="top">
       <h3>📱 Em qualquer lugar</h3>
-      Use no PC e no navegador do celular, em casa ou de fora (DDNS do roteador, com verificação em duas etapas). Ou coloque numa VPS atrás da Cloudflare e acesse de onde estiver, com a família.
+      Use no PC e no navegador do celular, em casa ou de fora (DDNS do roteador, com verificação em duas etapas). Ou crie o Cofre na nuvem e acesse de onde estiver, com a família, sem deixar um PC ligado.
     </td>
   </tr>
 </table>
@@ -113,7 +113,7 @@ O **Cofre Digital** é um controle financeiro pessoal e familiar completo que ro
 
 Use o Cofre pelo navegador do celular (Android ou iPhone):
 
-1. No PC, em **Configurações › Rede**, ligue "Acesso pela rede de casa" (num servidor, o Cofre já está acessível).
+1. No PC, em **Configurações › Rede**, ligue "Acesso pela rede de casa" (no Cofre na nuvem, pule este passo e use o endereço dele).
 2. No navegador do celular, abra o endereço que a tela mostra (começa com `https://`).
 3. Para ter um ícone na tela inicial, use **Instalar app** ou **Adicionar à Tela de Início**.
 
@@ -121,9 +121,18 @@ Use o Cofre pelo navegador do celular (Android ou iPhone):
 
 **Fora de casa:** em **Configurações › Rede › Acesso de fora de casa**, informe o endereço do DDNS do seu roteador e encaminhe a porta 8743. De fora, a verificação em duas etapas é obrigatória e as ações de administração só podem ser feitas em casa.
 
-### 🐳 Num servidor (VPS Linux)
+### ☁️ Na nuvem (Cloudflare, opcional)
 
-O mesmo Cofre roda com Docker numa VPS, atrás do Cloudflare Tunnel, sem nenhuma porta aberta. Cada versão traz a imagem `ghcr.io/vicentenetwork-sys/cofre-digital`, o `docker-compose.yml`, o `env.exemplo` e o `GUIA-CLOUDFLARE.md` com o passo a passo. Também há o binário avulso para Linux x64 e arm64.
+O mesmo Cofre roda na sua própria conta da Cloudflare, no plano grátis, sem servidor para cuidar.
+
+1. Tenha uma conta na [Cloudflare](https://dash.cloudflare.com/sign-up) e o [Node.js](https://nodejs.org) (versão LTS) instalado no Windows.
+2. Abra a [versão mais nova](../../releases/latest), baixe `CofreDigital-<versão>-cloudflare.zip` e extraia numa pasta.
+3. Siga o `LEIA-ME.txt` do pacote: o `Instalar-Cofre-Nuvem.ps1` publica o Cofre e mostra o endereço e o token do primeiro acesso.
+4. No primeiro acesso, defina a senha, guarde a **chave de recuperação** e cadastre um aplicativo autenticador. Na nuvem, a verificação em duas etapas é obrigatória para todos os usuários.
+
+O Cofre do Windows pode buscar todo dia o backup do Cofre na nuvem e guardar uma cópia no PC.
+
+> A versão para VPS Linux (Docker) terminou na 5.29.0. Para mudar para o Windows ou para a nuvem, faça um backup na VPS e restaure no Cofre novo.
 
 ## Segurança e atualizações
 
